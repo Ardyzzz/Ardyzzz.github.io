@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,27 +30,76 @@
         .logo-text span {
             color: #ffffff;
             font-weight: 400;
+            margin-left: 5px;
         }
         .hero {
             text-align: center;
-            padding: 60px 20px;
+            padding: 60px 20px 40px 20px;
             background: linear-gradient(180deg, #161616 0%, #111111 100%);
         }
         .hero h1 {
             font-size: 2.2rem;
-            margin-bottom: 10px;
+            margin-bottom: 5px;
             font-weight: 700;
+        }
+        .hero .tagline {
+            color: #FFCC00;
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
         }
         .hero p {
             color: #aaaaaa;
             font-size: 1.1rem;
             max-width: 600px;
-            margin: 0 auto 30px auto;
+            margin: 0 auto;
         }
         .container {
             max-width: 800px;
             margin: 0 auto;
             padding: 20px;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        @media (min-width: 600px) {
+            .features-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        .feature-card {
+            background-color: #161616;
+            border: 1px solid #222222;
+            border-radius: 8px;
+            padding: 25px;
+            transition: border-color 0.2s ease;
+        }
+        .feature-card:hover {
+            border-color: #333333;
+        }
+        .feature-card .tag {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #666666;
+            margin-bottom: 5px;
+            display: block;
+        }
+        .feature-card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.3rem;
+            color: #ffffff;
+        }
+        .feature-card p {
+            margin: 0;
+            color: #aaaaaa;
+            font-size: 0.9rem;
+            line-height: 1.5;
         }
         .cta-box {
             background-color: #1a1a1a;
@@ -58,6 +108,7 @@
             padding: 40px 30px;
             text-align: center;
             box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            margin-top: 20px;
         }
         .btn-main {
             display: inline-block;
@@ -91,10 +142,38 @@
 
     <div class="hero">
         <h1>Institutional Trading Infrastructure</h1>
+        <div class="tagline">Trade like a FibsMaster</div>
         <p>Access global markets with competitive execution parameters through our verified partner routing hub.</p>
     </div>
 
     <div class="container">
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="tag">Features</span>
+                <h3>Lower your trading cost</h3>
+                <p>Pay less, keep more. Optimize your expenses by trading with tight, exceptionally stable spreads designed to preserve operational capital.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="tag">Instruments</span>
+                <h3>Elevate your forex experience</h3>
+                <p>Access top-tier conditions on major and exotic pairs. Experience fast execution and high stability on every market order entry.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="tag">Instruments</span>
+                <h3>Choose from a variety of metals</h3>
+                <p>Diversify your portfolio beyond spot gold. Execute structural setups on silver, platinum, and palladium with stable pricing data streams.</p>
+            </div>
+
+            <div class="feature-card">
+                <span class="tag">Features</span>
+                <h3>Instant withdrawals</h3>
+                <p>Maintain full control over your liquidity. Access automated transaction routing for immediate processing of funds, 24 hours a day.</p>
+            </div>
+        </div>
+
         <div class="cta-box">
             <h2>Create Your Trading Account</h2>
             <p style="color: #aaaaaa; margin-bottom: 25px;">Register your profile directly on the secure server cluster.</p>
